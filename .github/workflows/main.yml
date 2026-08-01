@@ -1,16 +1,14 @@
-name: First WorkFlow
+name: github Actions Hello world
 
-on:
+on: 
   push:
     branches:
-      - main
-
+      - master
 
 jobs:
   example-job:
     runs-on: ubuntu-latest
-
     steps:
-      - name: print a welcome message
-        run: echo "Welcom to first Github actions workflow"
+      - name: Print hello in the terminal
+        run: echo "Hello to first GHActions course"
         
