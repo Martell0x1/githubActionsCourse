@@ -12,3 +12,8 @@ jobs:
       - name: Print hello in the terminal
         run: echo "Hello to first GHActions course"
         
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Listing Repository Files
+        run: ls -lahi
