@@ -8,8 +8,9 @@ on:
     paths:
       - "src/**" # runs only when this paths are changing
   pull_requests:
-    - main
-    - "release/**"
+    branches:
+      - main
+      - "release/**"
 
 
 jobs:
