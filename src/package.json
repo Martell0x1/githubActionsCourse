@@ -1,7 +1,7 @@
 {
   "name": "simple-node-app",
   "version": "1.0.1",
-  "description": "A simple nodejs application for github action course",
+  "description": "A very simple nodejs application for github action course",
   "main": "src/app.js",
   "scripts": {
     "test": "bash src/test.sh"
