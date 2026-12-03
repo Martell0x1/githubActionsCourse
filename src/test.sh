@@ -10,5 +10,5 @@ if [ "$OUTPUT" == "$EXCPECT" ]; then
 
 else
   echo "Test Failed: Excpected '$EXCPECT' but got '$OUTPUT'"
-  exit 0
+  exit 1
 fi
